@@ -43,7 +43,8 @@ jobs:
       - name: Build (base from Pages settings)
         run: npm run build
         env:
-          VITE_BASE: ${{ steps.pages.outputs.base_path || '/' }}
+          # base_path 는 "/Solexmso" 처럼 끝 슬래시가 없어 %BASE_URL% 조합이 깨지므로 슬래시를 붙인다
+          VITE_BASE: ${{ format('{0}/', steps.pages.outputs.base_path) }}
 
       - name: Add SPA fallback for sub-route refresh
         run: cp dist/index.html dist/404.html
