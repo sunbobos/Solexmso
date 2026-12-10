@@ -58,6 +58,20 @@ export const products = [
       "냉각·보호 및 유지보수 고려",
     ],
   },
+  {
+    id: "modular",
+    label: "RACK / MODULAR",
+    title: "모듈을 쌓아 맞추는 랙 타입 전원",
+    short: "랙 타입 모듈형 정류기",
+    image: "rack-modular-rectifier",
+    description:
+      "정류 모듈을 랙에 다단으로 조합해 필요한 출력을 구성합니다. 제어기와 계측기, 차단기·퓨즈를 하나의 캐비닛에 통합한 형태입니다.",
+    features: [
+      "다단 모듈 병렬 구성",
+      "랙 일체형 제어기·계측기",
+      "차단기·퓨즈·CT 보호 회로",
+    ],
+  },
 ];
 export const industries = [
   {
