@@ -1,0 +1,12 @@
+server:
+  address: ${SERVER_ADDRESS:0.0.0.0}
+  port: ${PORT:9091}
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  application:
+    name: solex
+  servlet:
+    multipart:
+      enabled: false
